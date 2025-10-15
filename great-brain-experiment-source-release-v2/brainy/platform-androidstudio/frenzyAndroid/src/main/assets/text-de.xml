@@ -1,0 +1,424 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<stringlist>
+  <string key="intro1"><![CDATA[Welcome to The Great Brain Experiment!  Are you faster or more attentive than other people? Can you remember more or make better choices?]]></string>
+  <string key="intro2"><![CDATA[By playing the games, you will be taking part in a huge science experiment! Your results will be used by scientists in real research to find out how the brain works.]]></string>
+  <string key="intro3"><![CDATA[Each game tests one aspect of your brain.  After playing you'll be able to see how you compared to other players.  You can play the games again to improve your scores!]]></string>
+  <string key="intro4"><![CDATA[You can also read about the science behind each of the games.
+
+Time to test your brain!]]></string>
+
+  <string key="locconfirm"><![CDATA[
+  We would like to know your approximate location for the experiment. Your approximate location will be measured by GPS only once.
+
+  Is it OK if we ask your phone for your approximate location?]]></string>
+
+  <string key="stats"><![CDATA[Here you can see your score compared to other players.  The face icons represent the scores of other players of The Great Brain Experiment!  Using the drop down menus above, you can choose a group of other players to compare your scores with.]]></string>
+
+  <string key="tandc">
+    <![CDATA[Consent
+
+Whenever you play a game in The Great Brain Experiment,  your score is automatically sent to our server in an anonymised form.  We will use these scores to research how the brain works.  To collect this data, we need to have your consent.
+
+By tapping "I agree" below, you confirm that:
+
+- you know what data you'll be sending to us, why we're collecting this data, and what we'll use the data for
+- you agree to send this data to us
+- you understand that you can stop sending us data at any time, without affecting how you use the app
+- this is your mobile device
+
+Please scroll down and read the rest of the information carefully. You can find it again at any time in the 'Options' section of the app.
+
+..........................................................................................................................
+
+What's this research for?
+We want to know how some simple cognitive traits vary across large groups of people.  We also want to find people with interesting groups of traits who might participate in further research.  Above all, we want you to enjoy the game, and find out a bit more about what psychologists do to investigate the brain.
+
+What will I do?
+You will provide some basic demographic information, and confirm some settings in order to sign up.  After that, you are free to play the games as many or as few times as you like, and we will get useful data each time you play.
+
+How long will it take?
+The sign-up process should only take a few minutes.  Each game takes about five minutes to play, and you can play them as much or as little as you like.
+
+What data will I be sharing?
+Your test scores and the basic details you give us in the app will be sent to us.
+
+What will you do with this data?
+We'll use it for our academic research, and to create the summary data that all app users can see.  We'll apply statistical methods to the combined responses from everyone taking part. If you're interested in the data collected, go to the 'Compare' screen - this will allow you to see test scores for different types of app users.  We'll also use the data for our scientific research, and we'll publish the results in scientific journals.  The papers will be available to read online - go to the news page to see details of recent studies.  In all cases, we'll never report any individual's responses - only information at the group level.
+
+We also might like to invite you to take part in further research based on your game scores.  We'd send you an anonymous invitation though the app.
+
+Is it anonymous?
+Yes. We won't know who you are. We don't ask for your name or for any other identifying information, and we don't need your phone number to send notifications to your phone.
+
+Is it confidential?
+Yes. We won't disclose your data to any third party unless (1) we're required by law to do so, or (2) we do so under a strict contractual agreement with other academic researchers, exclusively for the purpose of academic research at a recognised institution.
+
+Is it secure?
+The data is not encrypted before it is submitted over the internet.  However, no personal information is used by the app or sent to us.
+
+Do I have to take part in the research to use the app?
+If you don't want to take part in the research, go to the Options screen and change 'Participate in experiment' to 'Off' .  Your use of the app will be unaffected.  If you change your mind, you can change the setting back to 'On' at any time .
+
+Is it easy to get out of?
+Taking part is completely voluntary. You can change your preference in the Options menu at any time and without giving a reason.  You can withdraw completely from the experiment at any time in the Options menu and this will delete all your data from our data store. Or you can just delete this app from your mobile at any time (although once you've done this, you won't be able to delete your data from the  server).  We won't be able to remove your data from analyses that have already been completed.
+
+How much data does it use?
+Not very much.  The average user will use less than 1Mb in total during their time using the app. This doesn't include the data used to download or update the app.
+
+I have another question...
+If there's anything else you would like to know, please contact us:
+- email at info@thegreatbrainexperiment.com
+- write us at the Wellcome Trust Centre for Neuroimaging, 12 Queen Square, London WC1N 3BG
+- visit www.thegreatbrainexperiment.com
+
+]]>
+  </string>
+
+  <string key="surveyinfo">
+  <![CDATA[In The Great Brain Experiment, you will be participating in a science experiment.  We ask for your information about yourself to allow us to compare results across groups.  All information submitted is anonymous.]]>
+  </string>
+
+
+  <string key="wmgameover"><![CDATA[Your game is over.  Why not try again to see if you can get further?]]></string>
+
+  <string key="wmnextlevel"><![CDATA[Well done!  You've advanced to the next level. Can you solve the next one?]]></string>
+
+  <string key="wmintro">
+    <![CDATA[Working Memory is the ability to remember information for short periods of time. In daily life we need it for problem solving, arithmetic, decision making and even understanding sentences. Scientists are now asking what it is about the brain that limits the amount we can hold in working memory, and how it can be improved.]]>
+  </string>
+
+
+  <string key="wmneuro"><![CDATA[The number of items that can be held in working memory varies among healthy people. A reduced capacity is associated with normal aging, in addition to certain neurological and psychiatric disorders such as ADHD and schizophrenia. Scientists are trying to work out why.
+
+An area of the front of the brain might boost the storage of relevant items when faced with distraction. The ability to ignore irrelevant information seems also to involve the basal ganglia, deep within the brain. Scientists are keen to understand how these brain areas interact with the natural brain molecule dopamine, and what effect this has on memory and disease.]]></string>
+
+
+  <string key="ftintro">
+    <![CDATA[Every day we have to resist the urge to do things that are nice now, but hurt us in the long run, such as eating tasty but unhealthy foods.
+
+In the game we measure how fast you are at stopping an urge to perform an action. ]]>
+  </string>
+
+  <string key="ftneuro"><![CDATA[In our research we look at how we control our actions. Using magnetic resonance imaging we can study brain activity related to stopping a response. A network of areas becomes active: the front of the brain on the right (this processes the signal to stop), the motor system (this needs to be stopped), and a part deep inside the brain which acts as an 'emergency brake'. People with attention deficit hyperactivity disorder (ADHD) or addictions are worse at stopping such urges, and we use little tasks like this game to study what might go wrong in the brains of these people.]]></string>
+
+
+  <string key="rhneuro"><![CDATA[Neural activity in several brain areas is higher after positive than negative outcomes. These areas include striatum and prefrontal cortex, regions receiving a lot of inputs from dopamine neurons. Parts of these same regions are involved in deciding when to take a certain option or to take a chance to maybe get a better outcome.
+
+People make different choices and this may be related to small differences in their brains and possibly their genes. Scientists are just starting to learn how rewards and choices relate to happiness. Why do people feel differently about the same outcomes? Help us find out.]]></string>
+
+  <string key="rhintro">
+    <![CDATA[We all view rewards differently and some people are more willing to take risks.
+
+See how good you are at making decisions by winning as many points as you can. At the same time, help scientists study happiness by reporting how you feel during the game.]]>
+  </string>
+
+  <!-- Start Translating here -->
+
+  <string key="rhname"><![CDATA[What makes me happy?]]></string>
+
+  <string key="rhinstruct">
+    <![CDATA[You start with 500 points.  Win as many points as you can. Tap on the certain option or spin the spinner to try to get more points. Choose wisely!
+
+Help us study happiness. When asked how you feel, move the slider to the right when you feel happy and to the left when you feel unhappy. Mark exactly how you feel at that moment.]]>
+  </string>
+
+  <string key="rhcontinue"><![CDATA[Continue]]></string>
+
+  <string key="rhhowhappy"><![CDATA[How happy are you right now?]]></string>
+
+  <string key="rhgain"><![CDATA[GAIN]]></string>
+
+  <string key="rhlose"><![CDATA[LOSE]]></string>
+
+  <string key="rhplayprompt"><![CDATA[Spin the spinner
+or play it safe!]]></string>
+
+  <string key="rhgamefinished"><![CDATA[Game
+Finished!]]></string>
+
+  <string key="rhscore"><![CDATA[Score]]></string>
+
+  <string key="rhveryhappy"><![CDATA[very happy]]></string>
+
+  <string key="rhveryunhappy"><![CDATA[very unhappy]]></string>
+
+  <string key="menu"><![CDATA[Menu]]></string>
+
+  <string key="exit"><![CDATA[Exit]]></string>
+
+  <string key="start"><![CDATA[Start]]></string>
+
+  <string key="yourscore"><![CDATA[Your Score:]]></string>
+
+  <!-- Fruit Tap -->
+
+  <string key="ftname"><![CDATA[Am I impulsive?]]></string>
+
+  <string key="ftinstruct">
+    <![CDATA[Fruit will fall on both sides of the screen
+Tap anywhere on the left and right side of the screen as the fruit passes over the grey circles to smash it
+If one of the fruits turns bad, don't smash that fruit, but still smash the fresh fruit on the other side!
+Sometimes you get a hint: a fruit that glows is more likely to turn bad.]]>  </string>
+
+  <string key="ftgetready"><![CDATA[Get Ready!]]></string>
+
+  <string key="ftgamefinished"><![CDATA[Game
+Finished!]]></string>
+
+  <string key="ftdonttouch"><![CDATA[Don't touch bad fruit!]]></string>
+
+  <string key="fttoosoon"><![CDATA[You touched too soon!]]></string>
+
+  <string key="fttoolate"><![CDATA[You touched too late!]]></string>
+
+  <string key="ftinside"><![CDATA[Touch the fruit
+inside the circles!]]></string>
+
+  <string key="ftonlyside"><![CDATA[If a fruit glows,
+only that side
+can turn bad!]]></string>
+
+  <string key="ftsocial"><![CDATA[I scored %d points on 'Am I impulsive?' in The Great Brain Experiment!  Can you beat me]]></string>
+
+  <!-- Fruit Tap End -->
+
+  <!-- Coconut Game Start -->
+
+  <string key="ccname"><![CDATA[How do I deal with pressure?]]></string>
+
+  <string key="ccinstruct"><![CDATA[Throw the ball to knock the coconut off the robot's head.
+
+Throw by tapping each of the circles in order. Beware: there is a time limit (indicated by the shrinking inner circles), and if you miss a circle, your throw will miss.
+
+The game gets harder as you progress through the levels, so think about which shots to attempt!
+
+On some trials you play to win points. In other trials you play to avoid losing points.
+
+If your score is reduced to zero, you will lose the game.  Get as high a score as you can.]]></string>
+
+  <string key="cctakeshot"><![CDATA[Take this shot?]]></string>
+
+  <string key="cctakeshot"><![CDATA[Tap all circles in order
+before the inner
+circles vanish!]]></string>
+
+  <string key="ccgameover"><![CDATA[Game Over!]]></string>
+
+  <string key="cccomplete"><![CDATA[Game
+Complete!]]></string>
+
+  <string key="cchurry"><![CDATA[Hurry up!]]></string>
+
+  <string key="ccslow"><![CDATA[Too slow!]]></string>
+
+  <!-- End Coconut Game -->
+
+  <!-- Begin Working Memory Game -->
+
+  <string key="wmname"><![CDATA[How much can I remember?]]></string>
+
+  <string key="wminstruct">
+    <![CDATA[Remember the pattern of red circles. Ignore the yellow circles.
+
+When asked, tap where the red circles were shown.
+
+If the red circles were shown one after another, click in the same order they appeared.]]>
+  </string>
+
+  <string key="wmclosely"><![CDATA[Watch closely!]]></string>
+
+  <string key="wmorder"><![CDATA[Repeat the pattern
+in the order shown!]]></string>
+
+  <string key="wmglow"><![CDATA[Touch the lights
+that glowed red!]]></string>
+
+  <string key="wmfinished"><![CDATA[Level
+Finished!]]></string>
+
+  <string key="wmyellow"><![CDATA[Don't touch the
+yellow circles!]]></string>
+
+  <string key="wmslow"><![CDATA[Too slow!]]></string>
+
+  <!-- End Working Memory Game -->
+
+  <string key="ccdebrief"><![CDATA[How many points you win depends on how well you know your abilities and whether you know when it is best to play it safe. Know your limits!]]></string>
+
+  <string key="ftdebrief">
+    <![CDATA[The front of the brain represents long-term goals (like staying on weight), and can exert control over other brain areas to resist urges. We think that in some disorders this control is disrupted.]]>
+  </string>
+
+  <string key="rhdebrief"><![CDATA[How many points you get depends on how willing you are to take risks under the right circumstances. Play again and see if you can win more points.]]></string>
+
+  <string key="wmdebrief"><![CDATA[Working memory is linked to how well we can attend to relevant information while ignoring distraction. This link, and what's going on in the brain, are not yet well understood. Working memory might improve with practice - so why not play again!]]></string>
+
+  <!-- Stop translating here -->
+
+  <string key="abname"><![CDATA[How much do I see?]]></string>
+
+  <string key="abintro"><![CDATA[Can your brain keep up with your eyes?  When lots of things happen very quickly, it can be hard to work out what we've seen at the same time as watching for new things.  This game tests how quickly your brain can make sense of what it sees.]]></string>
+  <string key="abinstruct"><![CDATA[Before each round starts, the instructions will tell you what to look out for.  You'll see a very fast series of photos on the screen.  When you see the second photo of the right type, remember it!  At the end of the photographs, you can tell us which one it was.]]></string>
+  <string key="abdebrief"><![CDATA[Can practice make your brain faster at seeing?  We don't know yet - play again and help us find out!]]></string>
+  <string key="abneuro"><![CDATA[If the first and second pictures you're watching for are very close together, you're much less likely to see the second picture.  It's as if the effort of seeing the first picture causes your brain to 'blink'.  Scientists call this the 'attentional blink effect'.  Different people experience different levels of the effect - 5% don't experience it at all! No-one knows why this effect happens, and why some people can avoid it. Attention is often one of the first things to go wrong in dementia, so finding out how attention normally works might give us clues about what causes brain degeneration.]]></string>
+
+  <string key="rdname"><![CDATA[How much can I hear?]]></string>
+
+  <string key="rdintro"><![CDATA[This game tests your ability to detect sounds against a noisy background. This is much like the 'cocktail party effect' where you might hear your name in the midst of other people talking. You'll be operating a radar dish and listening for ships at sea.]]></string>
+  <string key="rdinstruct"><![CDATA[This game is best played with headphones in a quiet room.
+
+You'll be operating an 'acoustic radar' dish, which detects the presence of objects based on the sounds they make. We need you to listen carefully and distinguish between ships at sea and other objects.
+
+If it's a ship, you'll hear a tone within the noisy background, starting somewhere in the middle of the sound. Try to detect whether each sound contains a tone emitted by a genuine ship. Tap the A or B buttons to select your answer.
+
+The task will become harder as you progress - please make a guess when in doubt. Try and score as many points as you can!]]></string>
+  <string key="rddebrief"><![CDATA[Your ear can often get used to distinguishing sounds with practice.  Play again and see if you can score more points!]]></string>
+
+  <string key="rdneuro"><![CDATA[The ability to detect a relevant sound by filtering out irrelevant sounds in the environment is crucial in day-to-day listening: imagine the consequence of not being able to detect the sound of an approaching vehicle against a noisy background.
+
+How the brain does this is still an active area of research in neuroscience. It is known that people with damage in certain parts of auditory and non-auditory brain lose this ability. Brain imaging in healthy individuals also show that such an ability requires not only the auditory brain but part of the brain outside it (e.g. areas involved in attention).]]></string>
+
+
+  <string key="cdintro"><![CDATA[We often make choices involving risk. Sometimes bigger gains are made by taking a riskier approach, but sometimes playing it safe yields more long-term rewards. People differ substantially in their risk-taking behaviour.
+
+In this card-turning game, you'll decide whether it's worth taking a risk in order to gain more points.]]></string>
+  <string key="cdname"><![CDATA[Am I a risk-taker?]]></string>
+  <string key="cdinstruct"><![CDATA[You will be playing a simple card game.  For each hand, choose the winning row to gain points.  You'll be told before each level how to find the winning row.
+
+To help you decide, touch a highlighted card to turn it over. This will cost you the number of points shown on the card back:
+
+
+
+
+
+
+
+
+When you think you know which is the winning row, touch the 'make a guess' button and then tap on the row. Try to make as many points as possible!]]></string>
+
+  <string key="cddebrief"><![CDATA[By accurately choosing whether to 'make a guess' or turn over another card, you should be able to take suitable risks and score more points. Play again to see if you could score higher!]]></string>
+
+  <string key="cdneuro"><![CDATA[Many neuroscientists are interested in why we make certain decisions. Recently, it has become popular to borrow ideas from economics to explain both human behaviour and brain activity whilst choices are being made.
+
+Economists have built models of how humans should use information about risk to guide their decisions. They have also studied where human behaviour systematically deviates from these predictions.
+
+Damage to certain brain regions, such as prefrontal cortex, impairs humans' ability to make risky decisions accurately. Using brain imaging, scientists are beginning to uncover what role these regions might play in the intact brain.]]></string>
+
+
+  <string key="ccintro"><![CDATA[ 这不就成功了！ 这不就成功了！这不就成功了！这不就成功了！这不就成功了！这不就成功了！这不就成功了！这不就成功了！ ]]></string>
+
+  <string key="ccneuro"><![CDATA[In many situations it is not just important to select the correct movement but also to perform it accurately.
+
+This ability varies greatly across people, and can be influenced if we are short on time or being watched. A failure to move accurately can have dramatic consequences, and we know that in some neurological and psychiatric disorders this ability is impaired. Scientists seek to determine exactly which factors influence the accuracy of our movements, and how this accuracy is controlled by specific brain chemicals such as dopamine.]]></string>
+
+  <string key="fsname"><![CDATA[Can I predict the future?]]></string>
+
+  <string key="fsintro"><![CDATA[In daily life, we make predictions about the future based on our past experiences. We often use these predictions in order to decide what to do next.
+
+In this game we measure how well you can predict future events.]]></string>
+  <string key="fsinstruct0"><![CDATA[Go fishing each day for red and yellow fish. You get 1 point for each red fish you catch, but no points for yellow fish.
+
+Earn points by correctly predicting how many red fish you'll catch the following day. Watch to see how many red fish you caught, and try to use that to work out the next day's catch. You get 15 points if your prediction is within 2 fish of your actual catch.
+
+Try to win as many points as you can!]]></string>
+
+  <string key="fsinstruct1"><![CDATA[Go fishing each day for red and yellow fish.
+
+Earn points by correctly predicting how many red fish you'll catch the following day. Watch to see how many red fish you caught, and try to use that to work out the next day's catch. You get 15 points if your prediction is within 2 fish of your actual catch.
+
+Try to win as many points as you can!]]></string>
+
+  <string key="fsinstruct2"><![CDATA[Go fishing each day for red and yellow fish.  You get 1 point for each red fish you catch, but no points for yellow fish.
+
+Earn extra points by correctly predicting how many red fish you'll catch the following day. Watch to see how many red fish you caught, and try to use that to work out the next day's catch. You get 150 points if your prediction is within 2 fish of your actual catch.
+
+Try to win as many points as you can!]]></string>
+
+  <string key="fsinstruct3"><![CDATA[Go fishing each day for red and yellow fish. Position your net carefully to catch as many red fish as you can. You get 1 point for each red fish you catch, but no points for yellow fish.
+
+Earn extra points by correctly predicting how many red fish you'll catch the following day. Watch to see how many red fish you caught, and try to use that to work out the next day's catch. You get 15 points if your prediction is within 2 fish of your actual catch.
+
+Try to win as many points as you can!]]></string>
+
+  <string key="fsinstruct4"><![CDATA[Go fishing each day for red and yellow fish. Position your net carefully to maximise your score.
+
+Earn points by correctly predicting how many red fish you'll catch the following day. Watch to see how many red fish you caught, and try to use that to work out the next day's catch. You get 15 points if your prediction is within 2 fish of your actual catch.
+
+Try to win as many points as you can!]]></string>
+
+  <string key="fsinstruct5"><![CDATA[Go fishing each day for red and yellow fish. Position your net carefully to catch as many red fish as you can. You get 1 point for each red fish you catch, but no points for yellow fish.
+
+Earn extra points by correctly predicting how many red fish you'll catch the following day. Watch to see how many red fish you caught, and try to use that to work out the next day's catch. You get 150 points if your prediction is within 2 fish of your actual catch.
+
+Try to win as many points as you can!]]></string>
+
+  <string key="fsdebrief"><![CDATA[How many points you get depends on your ability to pay attention and make predictions. Play again and see if you can win more points.]]></string>
+
+  <string key="fsneuro"><![CDATA[The ability to learn from observations of the world, and to predict what will happen in the future, varies among healthy people. Abnormal learning and predicting is associated with a variety of psychiatric disorders, including depression and schizophrenia. Neuroscientists are trying to discover more about how learning works in healthy people to better understand what happens in these disorders.
+
+Learning and predicting engages a network of brain regions including the anterior cingulate cortex, medial prefrontal cortex, lateral prefrontal cortex, and the striatum. Scientists are currently working to find out the specific functions of each region.]]></string>
+
+
+  <string key="credits">
+    <![CDATA[
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+The Great Brain Experiment is a project funded by the Wellcome Trust and developed by the Wellcome Trust Centre for Neuroimaging at University College London.
+
+Neuroscience Core team:
+Rick Adams, Harriet Brown, Robb Rutledge, Peter Smittenaar, Peter Zeidman
+
+Contributing Neuroscientists:
+Sven Bestmann, Molly Crockett, Tim Griffiths, Laurence Hunt, Sukhbinder Kumar, Christoph Mathys, Fiona McNab, Sundeep Teki
+
+Faculty supervisor:
+Ray Dolan
+
+Consultants:
+Dan Jackson (UCL), Eve Macharia (UCL).
+
+
+White Bat Games
+
+Project Lead and Programming:
+Neil Millstone
+
+Art:
+Jonathan Howard
+
+Music:
+Kevin MacLeod
+
+Sound effects courtesy of freesound.org
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+]]></string>
+
+</stringlist>

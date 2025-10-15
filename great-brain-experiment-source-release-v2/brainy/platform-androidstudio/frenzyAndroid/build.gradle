@@ -1,0 +1,97 @@
+apply plugin: 'com.android.application'
+
+
+android {
+    namespace "uk.ac.ucl.greatbrainexperiment"
+    compileSdkVersion 27
+    buildToolsVersion "30.0.3"
+    ndkVersion "21.3.6528147"
+    externalNativeBuild {
+        ndkBuild {
+            path "../jni/Android.mk"
+        }
+    }
+    packagingOptions {
+        pickFirst "lib/arm64-v8a/libgl2jni.so"
+        pickFirst "lib/arm64-v8a/libc++_shared.so"
+        pickFirst "lib/armeabi-v7a/libgl2jni.so"
+        pickFirst "lib/armeabi-v7a/libc++_shared.so"
+    }
+    defaultConfig {
+        applicationId "uk.ac.ucl.greatbrainexperiment"
+        minSdkVersion 19
+        targetSdkVersion 27
+
+        ndk {
+            // Specifies the ABI configurations of your native
+            // libraries Gradle should build and package with your app.
+            abiFilters 'armeabi-v7a', 'arm64-v8a'
+        }
+    }
+    sourceSets.main {
+        jniLibs.srcDirs = [ "../jniLibs" ]
+    }
+
+
+    // Important note:
+    // I wasn't able to track down why the built librarires don't end up in the JNI folder
+    // with ndk-build, so I added tasks below to do it here. This works fine, but
+    // I don't know whether the path for the intermediate file could change in future
+    // versions of Android Studio. If it does, the paths below should be updated, but the
+    // method itself should be sound.
+
+
+    task copyNativeLibV7() {
+        doLast {
+            copy {
+                from 'build/intermediates/merged_native_libs/debug/out/lib/armeabi-v7a'
+                into '../frenzyAndroid/src/main/jniLibs/armeabi-v7a'
+                include "*.so"
+            }
+        }
+    }
+
+    task copyNativeLibV8() {
+        doLast {
+            copy {
+                from 'build/intermediates/merged_native_libs/debug/out/lib/arm64-v8a'
+                into '../frenzyAndroid/src/main/jniLibs/arm64-v8a'
+                include "*.so"
+            }
+        }
+    }
+
+    tasks.whenTaskAdded { task ->
+        {
+            if (task.name == 'mergeDebugNativeLibs') {
+                copyNativeLibV7.dependsOn task
+                copyNativeLibV8.dependsOn task
+            }
+
+            if (task.name == "packageDebug")
+            {
+                task.dependsOn copyNativeLibV7
+                task.dependsOn copyNativeLibV8
+            }
+        }
+    }
+
+    tasks.withType(JavaCompile) {
+        options.encoding = 'UTF-8'
+    }
+
+    // End of copy hack
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.txt'
+        }
+    }
+    productFlavors {
+    }
+}
+
+dependencies {
+}
+

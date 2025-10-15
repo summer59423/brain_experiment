@@ -1,0 +1,12 @@
+.svn/*
+brainy/platform-androidstudio/frenzyAndroid/build/*
+brainy/platform-androidstudio/.idea/*
+brainy/platform-androidstudio/.gradle/*
+cmake-build-debug/*
+.idea/*
+brainy/platform-androidstudio/obj/*
+.DS_Store
+CMakeLists.txt
+brainy/platform-androidstudio/build/intermediates/*
+
+brainy/platform-androidstudio/frenzyAndroid/src/main/jniLibs/*

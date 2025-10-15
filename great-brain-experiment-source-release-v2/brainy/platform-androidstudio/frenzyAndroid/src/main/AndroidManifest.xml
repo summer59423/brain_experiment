@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+/*
+**
+** Copyright 2009, The Android Open Source Project
+**
+** Licensed under the Apache License, Version 2.0 (the "License"); 
+** you may not use this file except in compliance with the License. 
+** You may obtain a copy of the License at 
+**
+**     http://www.apache.org/licenses/LICENSE-2.0 
+**
+** Unless required by applicable law or agreed to in writing, software 
+** distributed under the License is distributed on an "AS IS" BASIS, 
+** WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. 
+** See the License for the specific language governing permissions and 
+** limitations under the License.
+            	android:launchMode="singleInstance"
+*/
+-->
+
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="uk.ac.ucl.greatbrainexperiment"
+	android:versionName="2.2" android:versionCode="11" android:installLocation="preferExternal">
+    
+    <uses-permission android:name="android.permission.INTERNET" />
+	<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+	<uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+	<uses-permission android:name="android.permission.WAKE_LOCK" />
+	<permission android:name="uk.ac.ucl.greatbrainexperiment.permission.C2D_MESSAGE" android:protectionLevel="signature"/>
+	<uses-permission android:name="uk.ac.ucl.greatbrainexperiment.permission.C2D_MESSAGE"/>
+				
+	<uses-feature android:glEsVersion="0x00010000"/>
+    <uses-sdk android:minSdkVersion="19" android:targetSdkVersion="27"/>
+    <application
+            android:icon="@drawable/icon" android:label="@string/title" android:name="com.whitebatgames.brainyapp.FruitFrenzyApplication"
+            android:allowBackup="true">
+        <activity android:name="com.whitebatgames.brainyapp.GL2JNIActivity"
+                android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+            	android:configChanges="orientation|keyboardHidden"
+            	android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <intent-filter>
+                <action android:name="com.whitebatgames.brainyapp.movisensxs" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+    </application>
+    
+    
+</manifest>
